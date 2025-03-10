@@ -1,0 +1,1 @@
+<p>Jede Woche wird hier ein neuer Satz erscheinen, am Ende soll alles eine Geschichte geben (hauptsächlich Spaß für uns)</p>

@@ -1,0 +1,24 @@
+title<:>ChatGPT im Schulalltag: Segen oder Fluch?
+In einer Welt, in der Technologie ständig neue Wege findet, sich in unseren Alltag zu integrieren, ist auch die Bildungswelt nicht immun gegenüber den Fortschritten der künstlichen Intelligenz. ChatGPT, ein Sprachmodell von OpenAI, hat in letzter Zeit viel Aufmerksamkeit erregt. Aber was genau ist ChatGPT, und welche Auswirkungen hat es auf den Schulalltag?
+ChatGPT ist ein fortschrittliches Sprachmodell, das auf maschinellem Lernen basiert und von OpenAI entwickelt wurde. Es hat die Fähigkeit, menschenähnliche Text zu generieren und kann in verschiedenen Kontexten eingesetzt werden. Im schulischen Umfeld kann ChatGPT als Werkzeug zur Unterstützung von Schülern dienen, indem es Informationen bereitstellt, Fragen beantwortet und Ideen generiert.
+Die guten Seiten:
+!!ul!!
+Hilfe bei Hausaufgaben: ChatGPT kann Schülern bei der Lösung von Hausaufgaben und Verständnisfragen helfen, indem es klare Erklärungen und Beispiele liefert.
+Kreative Anregungen: Für Schüler, die nach Inspiration suchen, kann ChatGPT Ideen für Projekte, Aufsätze oder kreative Arbeiten bieten.
+Sprachpraxis: Der regelmäßige Einsatz von ChatGPT ermöglicht Schülern eine praxisnahe Anwendung der Sprache, was ihre schriftlichen          Kommunikationsfähigkeiten verbessern kann.
+!!end!!
+Die schlechten Seiten:
+!!ul!!
+Abhängigkeit und Faulheit: Es besteht die Gefahr, dass Schüler sich zu sehr auf ChatGPT verlassen und ihre eigenen Denk- und Recherchefähigkeiten vernachlässigen.
+Qualitätskontrolle: Die generierten Texte von ChatGPT sind nicht fehlerfrei, und es kann schwierig sein, zwischen korrekten und fehlerhaften Informationen zu unterscheiden.
+Mangel an Originalität: Der Einsatz von ChatGPT könnte dazu führen, dass Schüler weniger originelle Ideen entwickeln, da sie sich stark auf vorgefertigte Texte verlassen.
+!!end!!
+Kritischer Blick auf ChatGPT:
+Doch wie schwer ist es, einen von ChatGPT generierten Text zu erkennen? Nun, der Einleitungstext, den Sie gerade gelesen haben, wurde vollständig von ChatGPT verfasst. Es könnte überraschend sein, wie einfach KI-Modelle in unseren Schreibstil integriert werden können. Daher ist es wichtig, dass Lehrer und Schüler gleichermaßen lernen, mit Technologie kritisch umzugehen und ihre Grenzen zu verstehen. Insgesamt bietet ChatGPT im Schulalltag sowohl Vor- als auch Nachteile.
+Es ist wichtig, Technologie verantwortungsbewusst zu nutzen und sicherzustellen, dass sie als Unterstützung und nicht als Ersatz dient. 
+(geschrieben von Lilian Herner 10d)
+Quellen:
+!!ol!!
+https://www.cloudcomputing-insider.de/was-ist-chatgpt-a-a8d211bab4221b492f00f9af66329f7b/
+https://www.institut-bildung-coaching.de/wissen/chat-gpt-der-schule-risiko-oder-chance 
+!!end!!

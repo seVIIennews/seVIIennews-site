@@ -1,0 +1,11 @@
+body {
+    display: flex;
+}
+nav {
+    height: 100%;
+    position: sticky;
+    overflow: hidden;
+}
+main {
+    overflow: scroll;
+}
