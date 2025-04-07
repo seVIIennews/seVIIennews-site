@@ -1,5 +1,9 @@
 /* General */
 
+main {
+    background-color: #fff;
+}
+
 body {
     margin: 0 0 0 0;
     padding: 0;
@@ -8,18 +12,23 @@ body {
     display: flex;
     min-height: 100vh;
     background-color: #DEDEEF;
+    animation: fadeIn 1s ease-in-out;
+    justify-content: center;
 }
 ol > li, ul > li {
     padding-bottom: 1em;
 }
 
+
 a {
     color: #000;
     font-style: italic;
     text-decoration: none;
+    animation: fadeIn 1.5s ease-in-out;
 }
 a:hover {
     text-decoration: dotted;
+    color: #e00;
 }
 a:hover.S {
     color: #e00
@@ -60,25 +69,50 @@ nav {
     position: -webkit-sticky;
     position: sticky;
     top: 10px;
+    text-align: center;
+    animation: slideLeft 1s ease-in-out;
 }
 nav h1 {
     padding: 0 0 1em 0;
+    transition: transform 0.25s;
 }
+
+nav h1:hover {
+    transform: scale(1.15);
+}
+
 nav li {
     width: 100%;
     list-style: none;
     /* Safari hack, see https://www.scottohara.me/blog/2019/01/12/lists-and-safari.html */
 	list-style: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E");
+    transition: all 0.25s;
 }
+
+nav li:hover {
+    transform: scale(1.15);
+}
+
 nav ul {
     padding: 0;
     display: block;
     width: 100%;
+    animation: backLeft 1.25s ease-in-out;
 }
 nav a {
     font-style: normal;
     text-decoration: none;
     color: #000;
+    transition: all 1s;
+}
+
+nav img {
+    transition: transform .2s;
+}
+
+nav img:hover {
+    cursor: pointer;
+    transform: scale(1.25);
 }
 
 /* Main section - content, footer etc */
@@ -95,14 +129,33 @@ main {
     top: 0;
     min-height: calc(100vh - 8rem - 2em);
 }
+
+
 article {
-    
+    margin-top: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
     max-width: 50em;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-inline: 10% 10%;
+    /*background-image: radial-gradient(closest-side, #DEDEEF, #9f9fd4);*/
+    background-color: #DEDEEF;
+    animation: slideRight 1s ease-in-out;
+    overflow: hidden;
 }
 
 ol.articles {
     /*article list*/
     list-style-type: upper-roman;
+    margin-top: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    max-width: 50em;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-inline: 10% 10%;
+    background-color: #DEDEEF;
 }
 ol.articles > li {
     padding-bottom: 3em;
@@ -110,28 +163,234 @@ ol.articles > li {
 
 #content {
     padding: 0em 1.5em 1.5em 1.5em;
+    animation: back 1s ease-in-out;
+
 }
 
 .title-screen {
-    background-image: url(/seVIInews/site/title.jpg);
+    background-image: url("title2.jpg");
     background-size:cover;
     width: 100%;
     height: 100vh;
     color: white;
     text-align: center;
+    animation: fadeIn 1s ease-in-out;
+    text-align: center;
 }
 .title-screen h1 {
-    margin: auto;
-    padding-top: 40vh;
-    font-size: 100px
+    margin: 0;
+    padding-top: 45vh;
+    font-size: 150px;
+    text-align: center;
+    line-height: 1;
+    position: absolute;
+    color: #fff;
+    left: 35%;
+    overflow: hidden;
+    transition: all 2s;
+}
+
+
+.title-screen h1 span {
+    display: block;
+    animation: reveal 2.5s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.title-screen h1:hover {
+    cursor: default;
+    visibility: visible;
+}
+
+.title-screen h1::selection {
+    color: #fff;
+    background-color: transparent;
 }
 
 footer {
-    background-color: #DEDEEF;
+    background-color: #fff;
     height: 8rem;
+    animation: fadeIn 1s ease-in-out;
+    padding-left: 20px;
+    padding-top: 35px;
 }
+
 footer p {
     font-size: 0.7em;
     margin: 0 0 0 0;
     padding: 0 0 ;
+}
+
+p::selection {
+    background-color: #e00;
+    color: #fff;
+}
+
+h1::selection {
+    background-color: #e00;
+    color: #fff;
+}
+
+h2::selection {
+    background-color: #e00;
+    color: #fff;
+}
+
+a::selection {
+    background-color: #e00;
+    color: #fff;
+}
+
+li::selection {
+    background-color: #e00;
+    color: #fff;
+}
+
+img::selection {
+    background-color: #e00;
+    color: #fff;
+}
+
+.SubmitBtn {
+    margin-top: 25px;
+    background-color: rgb(10, 132, 255);
+    font-size: 1rem;
+    border-radius: 25px;
+    border: 2px outset #333;
+    height: 50px;
+    width: 150px;
+    cursor: pointer;
+    transition: all .2s .07s;
+    color: #fff;
+}
+
+.SubmitBtn:hover {
+    background-color: rgb(11, 112, 212);
+    transform: scale(1.15);
+    border: none;
+}
+
+/* Fade In on Scroll 
+.hidden {
+    opacity: 0;
+    transition: all 1.5s;
+    filter: blur(5px);
+    transform: translateY(200px);
+    transition-delay: 0.1s;
+    overflow: hidden;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+    overflow: hidden;
+} */
+
+/*Over the Top Version*/ 
+.hidden {
+    opacity: 0;
+    transition: all 1.5s;
+    filter: blur(5px);
+    transform: scale(0.75);
+    transition-delay: 0.1s;
+    overflow: hidden;
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+    overflow: hidden;
+} 
+
+
+/* Animations */
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        filter: blur(100%);
+    }
+
+    100% {
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(100px);
+        filter: blur(1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+        filter: blur(0);
+    }
+}
+
+@keyframes slideLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-150px) scale(0.75);
+        filter: blur(1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0px) scale(1);
+        filter: blur(0);
+    }
+}
+
+@keyframes slideRight {
+    0% {
+        opacity: 0;
+        transform: translateX(500px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+@keyframes reveal {
+    0% {
+        transform: translate(0, 100%);
+        filter: blur(1);
+    }
+    100% {
+        transform: translate(0, 0);
+        filter: blur(0);
+    }
+}
+
+@keyframes back {
+    0% {
+        opacity: 0;
+        filter: blur(5px);
+        transform: translateZ(-100px) scale(0.75);
+        overflow: hidden;
+    } 100% {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateZ(0) scale(1);
+        overflow: hidden;
+    }
+}
+
+@keyframes backLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px) scale(0.75);
+        overflow: hidden;
+    } 100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+        overflow: hidden;
+    }
 }
