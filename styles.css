@@ -19,6 +19,17 @@ ol > li, ul > li {
     padding-bottom: 1em;
 }
 
+p {
+    font-family: Raleway, Arial, Helvetica, sans-serif;
+    font-size: 0.9em;
+    line-height: 1.75em;
+    padding: 1rem;
+}
+p.question {
+    font-weight: bold;
+    font-style: italic;
+}
+
 
 a {
     color: #000;
