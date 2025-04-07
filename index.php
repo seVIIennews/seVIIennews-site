@@ -4,8 +4,9 @@
         <title>seVIInews - Schülerzeitung des Siebenpfeiffer-Gymnasiums Kusel</title>
         <meta charset="utf-8">
         <link rel="stylesheet" href="styles.css">
+        <script defer src="script.js"></script>
     </head>
-    <body>
+    <body onload="Disclaimer()">
         <div id="sidebar">
             <nav>
                 <?php
@@ -19,10 +20,12 @@
         <div id="main-foot">
             <main>
                 <div class="title-screen">
-                    <!-- TODO: add some cool photo -->
-                    <h1>seVIIen news</h1>
+                    |<!--Add a cool photo-->
+                    <h1 id="firsttitle">
+                        <span class="hidden" draggable="false">seVIIen news</span>
+                    </h1>
                 </div>
-                <div id="content">
+                <div id="content" class="hidden">
                     <p>
                         Hallo zusammen! Ihr lest: Die neue, digitale Schülerzeitung des SGKs. Wer niemals später als die anderen erfahren will, was an unserer Schule geschieht, der ist hier genau richtig.
                         Unserem Namenspatron Philipp Jakob Siebenpfeiffer zu Ehren hat unsere Website insgesamt sieben Bereiche, die ihr unten erforschen könnt.
@@ -32,7 +35,7 @@
                     <?php
                         list_articles(10, "general", ".") # generate a list of the last 10 articles
                     ?>
-                    <article id="ziele">
+                    <article id="ziele" class="hidden">
                         <h2>Unsere Ziele/Aufgaben:</h2>
                         <ul>
                             <?php
@@ -40,7 +43,7 @@
                             ?>
                         </ul>
                     </article>
-                    <article id="ueberuns">
+                    <article id="ueberuns" class="hidden">
                         <h2>Wir über uns...</h2>
                         <p>(Stand: Schuljahr 2023/24)</p>
                         <?php
