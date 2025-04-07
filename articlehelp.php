@@ -37,6 +37,10 @@
             }
             if (preg_match("((h1|h2|h3|h4|h5|h6|h7)(<:>))\n", $line)) {
                 echo "<" . explode("<:>", $line)[0] . ">" . explode("<:>", $line)[1] . "</" . explode("<:>", $line)[0] . ">";
+            } elseif (str_contains($line, "q<:>")) {
+                ?>
+                    <p class="question"><?= explode("<:>", $line)[1] ?></p>
+                <?php
             } else {
                 ?>
                     <p><?= $line; ?></p>
